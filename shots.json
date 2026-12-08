@@ -1,0 +1,86 @@
+{
+ "duration_s": 62.15,
+ "flash": [
+  123,
+  127
+ ],
+ "fps": 30,
+ "note": "1 hook raft+fish+birds, 2 Canaries sailing Napoleon Solo, 3 gale whale smash, 4 escape+dive back, 5 salvage speargun/stills, 6 luckily/unluckily cut still, 7 golden rain catcher pint, 8 spearing dorado, 9 underwater floating garden, 10 day43 tear, 11 golden fork patch, 12 nine ships flare, 13 golden island lights, 14 birds/fishermen arrive, 15 golden rescue callback",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 123
+  },
+  {
+   "id": 2,
+   "a": 123,
+   "b": 311
+  },
+  {
+   "id": 3,
+   "a": 311,
+   "b": 458
+  },
+  {
+   "id": 4,
+   "a": 458,
+   "b": 582
+  },
+  {
+   "id": 5,
+   "a": 582,
+   "b": 719
+  },
+  {
+   "id": 6,
+   "a": 719,
+   "b": 853
+  },
+  {
+   "id": 7,
+   "a": 853,
+   "b": 938
+  },
+  {
+   "id": 8,
+   "a": 938,
+   "b": 1050
+  },
+  {
+   "id": 9,
+   "a": 1050,
+   "b": 1153
+  },
+  {
+   "id": 10,
+   "a": 1153,
+   "b": 1267
+  },
+  {
+   "id": 11,
+   "a": 1267,
+   "b": 1376
+  },
+  {
+   "id": 12,
+   "a": 1376,
+   "b": 1460
+  },
+  {
+   "id": 13,
+   "a": 1460,
+   "b": 1552
+  },
+  {
+   "id": 14,
+   "a": 1552,
+   "b": 1642
+  },
+  {
+   "id": 15,
+   "a": 1642,
+   "b": 1865
+  }
+ ]
+}
